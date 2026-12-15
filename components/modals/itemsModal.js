@@ -1,10 +1,11 @@
+/*
 import { useState, useContext, useRef } from "react";
-import { pantryContext } from "@/lib/store/inventory-context";
+//import { pantryContext } from "@/lib/store/inventory-context";
 import Modal from "@/components/modal";
 import { v4 as uuidv4 } from "uuid";
 
 function ItemsModal({ show, onClose }) {
-  const { pantryItems, setPantryItems } = useContext(pantryContext);
+  //const { pantryItems, setPantryItems } = useContext(pantryContext);
   const [selectedCategory, setSelectedCategory] = useState(null);
   return (
     <Modal show={show} onClose={onClose}>
@@ -17,3 +18,4 @@ function ItemsModal({ show, onClose }) {
 }
 
 export default ItemsModal;
+*/
