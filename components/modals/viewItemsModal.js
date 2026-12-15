@@ -62,11 +62,9 @@ function ViewItemsModal({ show, onClose, items }) {
   const deleteItemHandler = async (item) => {
     try {
       const updatedItems = items.items.filter((i) => i.id !== item.id);
-      console.log(updatedItems);
       const updatedItem = {
         items: [...updatedItems],
       };
-      console.log(updatedItem);
       await deleteItem(updatedItem, items.id);
     } catch (error) {
       throw error;
@@ -112,7 +110,6 @@ function ViewItemsModal({ show, onClose, items }) {
                   <button
                     className="border-2 border-amber-300 rounded-2xl"
                     onClick={() => {
-                      console.log(it);
                       setEditItem(it);
                       setShowEditModal(!showEditModal);
                       onClose(false);

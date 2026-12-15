@@ -62,11 +62,9 @@ function ViewEditItemsModal({ show, onClose, items, item }) {
   const editItemHandler = async (it) => {
     try {
       const updatedItems = items.items.filter((i) => i.id !== it.id);
-      console.log(updatedItems);
       const updatedItem = {
         items: [...updatedItems],
       };
-      console.log(updatedItem);
       await editItemPt1(updatedItem, items.id);
     } catch (error) {
       throw error;
@@ -89,7 +87,6 @@ function ViewEditItemsModal({ show, onClose, items, item }) {
     };
 
     try {
-      console.log(items.id);
       await editItemPt2(items.id, newItem);
       setNewItemAmount(0);
       setNewItemName("");
@@ -109,7 +106,6 @@ function ViewEditItemsModal({ show, onClose, items, item }) {
           value={newItemName}
           onChange={(e) => {
             setNewItemName(e.target.value);
-            console.log(newItemName);
           }}
           className="border-slate-600 border-2 rounded-2xl"
         />
@@ -120,7 +116,6 @@ function ViewEditItemsModal({ show, onClose, items, item }) {
           value={newItemAmount}
           onChange={(e) => {
             setNewItemAmount(e.target.value);
-            console.log(newItemAmount);
           }}
           className="border-slate-600 border-2 rounded-2xl"
         />
